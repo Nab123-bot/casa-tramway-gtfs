@@ -1,0 +1,6 @@
+# Chaque propriétaire est relecteur obligatoire des PR sur son module
+/server/                @Nab123-bot
+/src/api/               @Nab123-bot
+/src/features/stops/    @Ali-hub-dev
+/src/features/map/      @zakariabent
+/src/features/lines/    @Mazhine
